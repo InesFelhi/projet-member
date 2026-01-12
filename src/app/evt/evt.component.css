@@ -1,0 +1,60 @@
+/* Conteneur principal : centre la page */
+.table-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Header : Open à gauche, Filter à droite */
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 16px;
+  gap: 16px;
+}
+
+/* Style du tableau */
+.custom-table {
+  width: 100%;
+  max-width: 800px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  background-color: white;
+}
+
+/* Cellules du tableau */
+.mat-header-cell, .mat-cell {
+  padding: 12px 16px;
+}
+
+/* Boutons d'action */
+.action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.custom-action {
+  background-color: transparent !important;
+  color: #673ab7 !important;
+  box-shadow: none !important;
+  border-radius: 50%;
+  transition: background-color 0.2s;
+}
+
+.custom-action:hover {
+  background-color: rgba(103, 58, 183, 0.1);
+}
+
+/* Style du paginator */
+.mat-paginator {
+  margin-top: 16px;
+  display: flex;
+  justify-content: center;
+}

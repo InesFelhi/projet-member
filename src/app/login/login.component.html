@@ -1,0 +1,32 @@
+<div class="login-container">
+
+  <div class="header">
+    <img src="assets/logo.png" alt="Logo" class="logo" />
+    <h1>Laboratoire de Recherche</h1>
+    <p class="subtitle">Gestion des membres, publications, outils & événements</p>
+  </div>
+
+  <form (ngSubmit)="login()" class="login-box">
+
+    <h2>Se connecter</h2>
+
+    <mat-form-field appearance="fill">
+      <mat-label>Email</mat-label>
+      <input matInput type="email" name="email" [(ngModel)]="email" required>
+    </mat-form-field>
+
+    <mat-form-field appearance="fill">
+      <mat-label>Mot de passe</mat-label>
+      <input matInput type="password" name="password" [(ngModel)]="password" required>
+    </mat-form-field>
+
+    <button mat-raised-button color="primary" type="submit">
+      Connexion
+    </button>
+
+    <p class="note">
+      Accès réservé aux membres du laboratoire
+    </p>
+  </form>
+
+</div>

@@ -1,0 +1,20 @@
+<div class="form-container">
+  <form [formGroup]="form" (ngSubmit)="sub()" class="form-box">
+
+    <h2>Add or Update Tool</h2>
+
+    <mat-form-field appearance="fill">
+      <mat-label>Date</mat-label>
+      <input matInput formControlName="date" placeholder="YYYY-MM-DD" required>
+    </mat-form-field>
+
+    <mat-form-field appearance="fill">
+      <mat-label>Source</mat-label>
+      <input matInput formControlName="source" placeholder="source" required>
+    </mat-form-field>
+
+    <button mat-raised-button color="primary" type="submit">
+      Submit
+    </button>
+  </form>
+</div>

@@ -1,0 +1,35 @@
+<div class="form-container">
+  <form [formGroup]="form" (ngSubmit)="sub()" class="form-box">
+
+    <h2>Add or Update article</h2>
+
+    <mat-form-field appearance="fill">
+      <mat-label>Titre</mat-label>
+      <input matInput formControlName="titre" placeholder="titre" required>
+    </mat-form-field>
+
+    <mat-form-field appearance="fill">
+      <mat-label>type</mat-label>
+      <input matInput formControlName="type" placeholder="type" required>
+    </mat-form-field>
+
+    <mat-form-field appearance="fill">
+      <mat-label>Created Date</mat-label>
+      <input matInput formControlName="dateApparition" placeholder="YYYY-MM-DD" required>
+    </mat-form-field>
+    <mat-form-field appearance="fill">
+      <mat-label>Lien</mat-label>
+      <input matInput formControlName="lien" placeholder="lien" required>
+    </mat-form-field>
+
+
+    <mat-form-field appearance="fill">
+      <mat-label>sourcePdf</mat-label>
+      <input matInput formControlName="sourcePdf" placeholder="sourcePdf" required>
+    </mat-form-field>
+
+    <button mat-raised-button color="primary" type="submit">
+      Submit
+    </button>
+  </form>
+</div>

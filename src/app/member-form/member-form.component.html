@@ -1,0 +1,45 @@
+<div class="form-container">
+  <form [formGroup]="form" (ngSubmit)="sub()" class="form-box">
+
+    <h2>Ajouter ou Modifier un membre</h2>
+
+    <mat-form-field appearance="fill">
+      <mat-label>CIN</mat-label>
+      <input matInput formControlName="cin" placeholder="CIN" required>
+    </mat-form-field>
+
+    <mat-form-field appearance="fill">
+      <mat-label>Nom</mat-label>
+      <input matInput formControlName="nom" placeholder="Nom" required>
+    </mat-form-field>
+
+    <mat-form-field appearance="fill">
+      <mat-label>Prénom</mat-label>
+      <input matInput formControlName="prenom" placeholder="Prénom" required>
+    </mat-form-field>
+
+    <mat-form-field appearance="fill">
+      <mat-label>Type</mat-label>
+      <input matInput formControlName="type" placeholder="Type" required>
+    </mat-form-field>
+
+    <mat-form-field appearance="fill">
+      <mat-label>Email</mat-label>
+      <input matInput formControlName="email" placeholder="Email" required>
+    </mat-form-field>
+
+    <mat-form-field appearance="fill">
+      <mat-label>Date de naissance</mat-label>
+      <input matInput type="date" formControlName="dateNaissance" placeholder="YYYY-MM-DD" required>
+    </mat-form-field>
+
+    <mat-form-field appearance="fill">
+      <mat-label>CV (lien)</mat-label>
+      <input matInput formControlName="cv" placeholder="CV" required>
+    </mat-form-field>
+
+    <button mat-raised-button color="primary" type="submit">
+      Submit
+    </button>
+  </form>
+</div>

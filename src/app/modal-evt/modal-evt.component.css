@@ -1,0 +1,147 @@
+/* ================= MODAL CONTENEUR ================= */
+::ng-deep mat-dialog-container {
+  border-radius: 20px !important;
+  padding: 0 !important;
+  box-shadow: 0 10px 40px rgba(99, 102, 241, 0.2) !important;
+  overflow: hidden;
+  background: #ffffff;
+  animation: slideUp 0.4s ease-out;
+}
+/* ================= ACTIONS MODAL - CENTRAGE ================= */
+::ng-deep mat-dialog-actions {
+  display: flex !important;
+  justify-content: center !important; /* centre horizontalement */
+  gap: 16px; /* espace entre les boutons */
+  padding: 16px 24px 24px; /* même padding que ton style */
+}
+/* ================= TITRE DU MODAL ================= */
+::ng-deep mat-dialog-title {
+  padding: 24px;
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  text-align: center;
+  color: var(--primary-purple);
+  border-bottom: 1px solid var(--border-color);
+}
+
+/* ================= CONTENU ================= */
+::ng-deep mat-dialog-content {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ================= CHAMPS ================= */
+.form-field,
+::ng-deep mat-dialog-content mat-form-field {
+  width: 100%;
+}
+
+/* Inputs style identique au formulaire */
+::ng-deep mat-dialog-content
+.mat-form-field-appearance-fill
+.mat-form-field-flex {
+  background: var(--bg-light);
+  border-radius: 12px;
+  padding: 8px 16px;
+}
+
+::ng-deep mat-dialog-content
+.mat-form-field-appearance-fill.mat-focused
+.mat-form-field-flex {
+  background: #ffffff;
+  box-shadow: 0 0 0 2px var(--primary-purple);
+}
+
+::ng-deep mat-dialog-content .mat-form-field-label {
+  color: var(--text-secondary);
+}
+
+::ng-deep mat-dialog-content
+.mat-form-field.mat-focused
+.mat-form-field-label {
+  color: var(--primary-purple);
+}
+
+::ng-deep mat-dialog-content .mat-input-element {
+  color: var(--text-primary);
+}
+
+/* ================= ACTIONS ================= */
+::ng-deep mat-dialog-actions {
+  padding: 16px 24px 24px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  background: #ffffff;
+}
+
+/* ================= BOUTONS MODAL ================= */
+::ng-deep mat-dialog-actions button {
+  min-width: 100px;
+  height: 40px;
+  border-radius: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+/* ================= BOUTON SAVE (PRIMARY) ================= */
+::ng-deep mat-dialog-actions
+button.mat-raised-button.mat-primary {
+  background: #ffffff;
+  color: var(--primary-purple);
+  border: 2px solid var(--primary-purple);
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.15);
+}
+
+/* Hover SAVE */
+::ng-deep mat-dialog-actions
+button.mat-raised-button.mat-primary:hover {
+  background: linear-gradient(
+    135deg,
+    var(--primary-purple),
+    var(--primary-dark)
+  );
+  color: #ffffff;
+  border-color: transparent;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(99, 102, 241, 0.4);
+}
+
+/* ================= BOUTON CANCEL ================= */
+::ng-deep mat-dialog-actions button:not(.mat-primary) {
+  background: #f1f5f9;
+  color: var(--text-secondary);
+  border: none;
+}
+
+::ng-deep mat-dialog-actions button:not(.mat-primary):hover {
+  background: #e2e8f0;
+}
+
+/* ================= HINT ================= */
+::ng-deep mat-hint {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+/* ================= SUPPRESSION EFFETS MATERIAL ================= */
+::ng-deep .mat-dialog-container .mat-ripple,
+::ng-deep .mat-dialog-container .mat-button-focus-overlay {
+  display: none !important;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 480px) {
+  ::ng-deep mat-dialog-container {
+    border-radius: 16px !important;
+  }
+
+  ::ng-deep mat-dialog-title {
+    font-size: 18px;
+  }
+}

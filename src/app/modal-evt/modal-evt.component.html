@@ -1,0 +1,32 @@
+<mat-dialog-content [formGroup]="form">
+  <!-- Titre -->
+  <mat-form-field class="form-field">
+    <mat-label>Titre</mat-label>
+    <input matInput formControlName="titre" placeholder="Entrez le titre">
+  </mat-form-field>
+
+  <!-- Plage de dates -->
+  <mat-form-field class="form-field">
+    <mat-label>Date de début – Date de fin</mat-label>
+    <mat-date-range-input [rangePicker]="picker" [formGroup]="form">
+      <input matStartDate formControlName="dateDebut" placeholder="Début">
+      <input matEndDate formControlName="dateFin" placeholder="Fin">
+    </mat-date-range-input>
+    <mat-hint>MM/DD/YYYY – MM/DD/YYYY</mat-hint>
+    <mat-datepicker-toggle matIconSuffix [for]="picker"></mat-datepicker-toggle>
+    <mat-date-range-picker #picker></mat-date-range-picker>
+  </mat-form-field>
+
+  <!-- Lieu -->
+  <mat-form-field class="form-field">
+    <mat-label>Lieu</mat-label>
+    <input matInput formControlName="lieu" placeholder="Entrez le lieu">
+  </mat-form-field>
+</mat-dialog-content>
+
+<mat-dialog-actions >
+  <button mat-button (click)="close()">Close</button>
+  <button mat-raised-button color="primary" (click)="save()" [disabled]="form.invalid">
+    Save
+  </button>
+</mat-dialog-actions>

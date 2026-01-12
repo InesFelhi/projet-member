@@ -1,0 +1,40 @@
+<div class="cards-row">
+  <mat-card>
+      <mat-card-title>Members</mat-card-title>
+      <mat-card-content>{{Nb_Members}}</mat-card-content>
+  </mat-card>
+
+  <mat-card>
+      <mat-card-title>Events</mat-card-title>
+      <mat-card-content>{{Nb_Events}}</mat-card-content>
+  </mat-card>
+
+  <mat-card>
+      <mat-card-title>Articles</mat-card-title>
+      <mat-card-content>{{Nb_Articles}}</mat-card-content>
+  </mat-card>
+
+      <mat-card>
+      <mat-card-title>Tools</mat-card-title>
+      <mat-card-content>{{Nb_Tools}}</mat-card-content>
+  </mat-card>
+</div>
+
+<!-- 🔥 Ajoute ce conteneur -->
+<div class="charts-row">
+  <div class="chart-wrapper">
+    <canvas baseChart
+      [type]="'line'"
+      [datasets]="chartData"
+      [labels]="chartLabels">
+    </canvas>
+  </div>
+
+  <div class="chart-wrapper">
+    <canvas baseChart
+      [type]="'pie'"
+      [datasets]="chartData"
+      [labels]="chartLabels">
+    </canvas>
+  </div>
+</div>

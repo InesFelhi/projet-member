@@ -1,0 +1,60 @@
+/* Titre en violet profond */
+h2 {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: #673ab7; /* violet primaire */
+  padding: 16px 24px 8px 24px;
+}
+
+/* Contenu du dialogue */
+mat-dialog-content {
+  padding: 0 24px 16px 24px;
+  color: rgba(0, 0, 0, 0.7);
+  text-align: center;
+}
+
+mat-dialog-content p {
+  margin: 0;
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+/* Actions : boutons alignés à droite avec espace */
+mat-dialog-actions {
+  padding: 8px 24px 16px 24px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+/* Style des boutons */
+mat-dialog-actions button {
+  min-width: 80px;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+/* Bouton Cancel */
+mat-dialog-actions button:first-child {
+  background-color: #f5f5f5 !important;
+  color: #333 !important;
+  box-shadow: none !important;
+}
+
+mat-dialog-actions button:first-child:hover {
+  background-color: #e0e0e0 !important;
+}
+
+/* Bouton Delete (violet) */
+mat-dialog-actions button:last-child {
+  background-color: #673ab7 !important; /* violet principal */
+  color: white !important;
+  box-shadow: none !important;
+}
+
+mat-dialog-actions button:last-child:hover {
+  background-color: #512da8 !important; /* violet plus foncé au survol */
+}

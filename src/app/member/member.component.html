@@ -1,0 +1,76 @@
+<div class="table-container">
+  <div class="table-header">
+    <button mat-raised-button color="primary" routerLink="/create">
+      Create New
+    </button>
+  </div>
+
+  <table mat-table [dataSource]="dataSource" class="mat-elevation-z8">
+
+    <!-- Id Column -->
+    <ng-container matColumnDef="id">
+      <th mat-header-cell *matHeaderCellDef> Id </th>
+      <td mat-cell *matCellDef="let element"> {{element.id}} </td>
+    </ng-container>
+
+    <!-- Cin Column -->
+    <ng-container matColumnDef="cin">
+      <th mat-header-cell *matHeaderCellDef> Cin </th>
+      <td mat-cell *matCellDef="let element"> {{element.cin}} </td>
+    </ng-container>
+
+    <!-- Nom Column -->
+    <ng-container matColumnDef="nom">
+      <th mat-header-cell *matHeaderCellDef> Nom </th>
+      <td mat-cell *matCellDef="let element"> {{element.nom}} </td>
+    </ng-container>
+
+    <!-- Prenom Column -->
+    <ng-container matColumnDef="prenom">
+      <th mat-header-cell *matHeaderCellDef> Prenom </th>
+      <td mat-cell *matCellDef="let element"> {{element.prenom}} </td>
+    </ng-container>
+
+    <!-- Type Column -->
+    <ng-container matColumnDef="type">
+      <th mat-header-cell *matHeaderCellDef> Type </th>
+      <td mat-cell *matCellDef="let element"> {{element.type}} </td>
+    </ng-container>
+
+    <!-- CV Column -->
+    <ng-container matColumnDef="cv">
+      <th mat-header-cell *matHeaderCellDef> CV </th>
+      <td mat-cell *matCellDef="let element"> {{element.cv}} </td>
+    </ng-container>
+
+    <!-- Email Column -->
+    <ng-container matColumnDef="email">
+      <th mat-header-cell *matHeaderCellDef> Email </th>
+      <td mat-cell *matCellDef="let element"> {{element.email}} </td>
+    </ng-container>
+
+    <!-- DateNaissance Column -->
+    <ng-container matColumnDef="dateNaissance">
+      <th mat-header-cell *matHeaderCellDef> Date de Naissance </th>
+      <td mat-cell *matCellDef="let element"> {{element.dateNaissance}} </td>
+    </ng-container>
+
+    <!-- Action Column -->
+    <ng-container matColumnDef="action">
+      <th mat-header-cell *matHeaderCellDef> Action </th>
+      <td mat-cell *matCellDef="let element">
+        <div class="action-buttons">
+          <button mat-icon-button class="custom-action" (click)="delete(element.id)">
+            <mat-icon>delete</mat-icon>
+          </button>
+          <button mat-icon-button class="custom-action" routerLink="/{{element.id}}/edit">
+            <mat-icon>edit</mat-icon>
+          </button>
+        </div>
+      </td>
+    </ng-container>
+
+    <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+    <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+  </table>
+</div>

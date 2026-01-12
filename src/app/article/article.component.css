@@ -1,0 +1,139 @@
+/* ================= VARIABLES ================= */
+:root {
+  --primary-purple: #6366f1;
+  --primary-dark: #4f46e5;
+  --bg-light: #f8fafc;
+  --text-primary: #1e293b;
+  --text-secondary: #64748b;
+  --border-color: #e2e8f0;
+  --shadow: 0 8px 24px rgba(99, 102, 241, 0.15);
+}
+
+/* ================= CONTENEUR ================= */
+.table-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  font-family: 'Inter', sans-serif;
+  background: var(--bg-light);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+}
+
+/* ================= HEADER ================= */
+.table-header {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+/* Bouton CREATE — toujours violet */
+.table-header button {
+  background: #fff;
+  color: #673ab7;
+  border: 2px solid var(--primary-purple);
+  border-radius: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  display: flex;
+  align-items: center;
+  gap: 6px; /* pour icône éventuelle */
+  transition: all 0.3s ease;
+}
+
+/* Hover — texte et icône toujours violet */
+.table-header button:hover {
+  background: rgba(99, 102, 241, 0.1);
+  color: #673ab7;
+  border-color: var(--primary-purple);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(99, 102, 241, 0.15);
+}
+
+/* ================= TABLEAU ================= */
+table.mat-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  background: white;
+  box-shadow: var(--shadow);
+}
+
+/* ================= ENTÊTES ================= */
+.mat-header-cell {
+  background: var(--primary-purple);
+  color: #ffffff;
+  font-weight: 600;
+  text-transform: uppercase;
+  padding: 12px 16px;
+  font-size: 14px;
+}
+
+/* ================= CELLULES ================= */
+.mat-cell {
+  padding: 12px 16px;
+  color: #673ab7;
+  font-size: 14px;
+}
+
+/* Ligne hover */
+tr.mat-row:hover {
+  background-color: rgba(99, 102, 241, 0.05);
+}
+
+/* ================= ACTIONS ================= */
+.action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+/* Boutons Edit/Delete */
+.custom-action {
+  background-color: transparent !important;
+  color: #673ab7 !important;
+  border-radius: 50%;
+  box-shadow: none !important;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.custom-action:hover {
+  background-color: rgba(99, 102, 241, 0.15);
+  transform: scale(1.1);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .mat-header-cell, .mat-cell {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+
+  .table-header button {
+    font-size: 13px;
+    padding: 10px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .table-container {
+    padding: 12px;
+  }
+
+  .mat-header-cell, .mat-cell {
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+
+  .table-header button {
+    font-size: 12px;
+    padding: 8px 12px;
+  }
+}
